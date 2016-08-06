@@ -4,6 +4,6 @@
 
 # Chapter
 
-[[toc]]
+[[_TOC_]]
 
 [[link]]
