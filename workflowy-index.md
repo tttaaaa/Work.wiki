@@ -13,9 +13,53 @@ http://www.tjsg-kokoro.com
 
 ## カスタマイズ
 
-### 背景の変更
+### 背景・文字の変更
 
-### 文字の変更
+背景を変えるため、CSSをカスタマイズできるプラグインStylishをインストール。
+URLは以下
+https://addons.mozilla.org/ja/firefox/addon/stylish/
+
+このプラグインはすでにWeb公開されているプラグインを検索できる。
+一から全部作るほどデザインセンスはないため、プラグインを検索。
+背景黒色が好きなため、matFlow.drakを採用。
+
+ここに以下のカスタマイズを加えた。
+文字の色を変更させるために、以下の変更を加えた。
+
+
+```css
+/* self add */
+#documentView {
+
+    font-family: Sana, Calibri, Trebuchet, Verdana, sans-serif;
+
+}
+.contentBold{
+color:#00FFFF;
+font-weight:normal;
+}
+
+.contentItalic{
+color:#FF6347;
+text-style:normal;
+}
+
+
+.contentUnderline{
+    color: #7FFF00;
+/*border-bottom: 2px #7FFF00 solid; */
+text-decoration:none;
+/* background-color:#7FFF00; */
+}
+
+.contentBold.contentItalic {
+    font-size:large;
+    background-color:Sienna;
+    color:#FFFFFF;
+}
+    
+```
+
 
 ### キーバインド？
 
