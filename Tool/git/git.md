@@ -17,4 +17,10 @@ Gitの基本的なコマンドについて記載する。
 
 - git checkout
 
-git push _リモートリポジトリ_ _ローカルブランチ:リモートブランチ
+git push _リモートリポジトリ_ _ローカルブランチ:リモートブランチ_
+
+
+- warning: push.default is unset...
+git config --global push.default matching
+とすれば既存の設定と同じ状態が保てる．
+参考:http://qiita.com/yaotti/items/a8e9f5de8dcca81d3214
