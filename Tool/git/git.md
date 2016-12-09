@@ -20,6 +20,8 @@ Gitの基本的なコマンドについて記載する。
 git push _リモートリポジトリ_ _ローカルブランチ:リモートブランチ_
 
 
+git push orign master
+
 - warning: push.default is unset...
 git config --global push.default matching
 とすれば既存の設定と同じ状態が保てる．
