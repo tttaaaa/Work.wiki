@@ -1,4 +1,4 @@
-# 第2回ヴェイユ予想物語振り返り
+# 12/18 Weil Conejcture Seminare 2nd振り返り．
 
 ## 運営面
 
