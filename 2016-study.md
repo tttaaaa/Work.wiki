@@ -3,6 +3,22 @@
 2016年学んだこと,学びたいことをまとめる．
 ここにTeXのリンク等を貼りたい．
 
+## 2016年冬休みやりたいこと
+
+1. Weil Conjecture証明書ききる
+1. グレブナー基底と定理の自動証明まとめ
+1. Topological Data Analysisのs.tさんの資料まとめ
+1. 機械学習の論文(https://arxiv.org/pdf/1603.00988v4.pdf)を読む．
+1. モデル理論の勉強(http://www.math.ens.fr/~zchatzid/papiers/CUP-MT.pdf)を読む．
+1. Kurihara先生の論文読み直す．
+1. Katalan numberの論文読み直す．
+1. Rubyによる代数のアルゴリズム完成．
+1. 圏論の理解
+  - Kan拡張
+  - Yoneda's Lemma
+  - 2-category
+1. 類体論の復習
+1. スキーム論の発表の準備
 
 ## グレブナー基底
 - グレブナー基底の理論
