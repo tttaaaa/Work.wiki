@@ -1,7 +1,7 @@
 Welcome to the Work wiki!
 
 This is My Work Log.
-I mainly study mathmatics
+I mainly study mathmatics.
 
 
 まだ母国語でもまとまっていないので，日本語で書きます．
